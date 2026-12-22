@@ -1,0 +1,13 @@
+{
+  "id": "./", "name": "Iuran", "short_name": "Iuran", "description": "Pencatatan iuran dan kas organisasi", "lang": "id", "dir": "ltr",
+  "start_url": "./index.html", "scope": "./", "display": "standalone", "orientation": "any", "background_color": "#C2532E", "theme_color": "#C2532E", "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "./ikon/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./ikon/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./ikon/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Catat bayar", "url": "./index.html#/bayar", "icons": [{ "src": "./ikon/ikon-192.png", "sizes": "192x192" }] },
+    { "name": "Catat pengeluaran", "url": "./index.html#/pengeluaran", "icons": [{ "src": "./ikon/ikon-192.png", "sizes": "192x192" }] }
+  ]
+}
